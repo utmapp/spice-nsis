@@ -133,8 +133,11 @@
         </component>
         <component name="Microsoft-Windows-PnpCustomizationsWinPE" publicKeyToken="31bf3856ad364e35" language="neutral" versionScope="nonSxS" processorArchitecture="amd64">
             <!--
-              This makes the VirtIO drivers available to Windows, assuming that
-              the VirtIO driver disk is available as drive E:
+              This makes the VirtIO drivers available to Windows. The installer
+              ISO and this ISO are both USB CD drives, and Windows Setup letters
+              them in whichever order they come up (D: and E:, or later letters
+              when other volumes take D:), so every path is listed on D:, E: and
+              F:. Setup skips a path that does not exist.
               https://github.com/virtio-win/virtio-win-pkg-scripts/blob/master/README.md
             -->
             <DriverPaths>
@@ -157,6 +160,12 @@
                 <PathAndCredentials wcm:action="add" wcm:keyValue="6">
                     <Path>E:\Drivers\viogpudo\w10\amd64</Path>
                 </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="16">
+                    <Path>D:\Drivers\viogpudo\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="26">
+                    <Path>F:\Drivers\viogpudo\w10\amd64</Path>
+                </PathAndCredentials>
                 -->
                 <PathAndCredentials wcm:action="add" wcm:keyValue="7">
                     <Path>E:\Drivers\viorng\w10\amd64</Path>
@@ -166,6 +175,60 @@
                 </PathAndCredentials>
                 <PathAndCredentials wcm:action="add" wcm:keyValue="9">
                     <Path>E:\Drivers\Balloon\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="11">
+                    <Path>D:\Drivers\qemufwcfg\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="12">
+                    <Path>D:\Drivers\vioscsi\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="13">
+                    <Path>D:\Drivers\viostor\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="14">
+                    <Path>D:\Drivers\vioserial\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="15">
+                    <Path>D:\Drivers\qxldod\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="16">
+                    <Path>D:\Drivers\viogpudo\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="17">
+                    <Path>D:\Drivers\viorng\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="18">
+                    <Path>D:\Drivers\NetKVM\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="19">
+                    <Path>D:\Drivers\Balloon\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="21">
+                    <Path>F:\Drivers\qemufwcfg\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="22">
+                    <Path>F:\Drivers\vioscsi\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="23">
+                    <Path>F:\Drivers\viostor\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="24">
+                    <Path>F:\Drivers\vioserial\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="25">
+                    <Path>F:\Drivers\qxldod\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="26">
+                    <Path>F:\Drivers\viogpudo\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="27">
+                    <Path>F:\Drivers\viorng\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="28">
+                    <Path>F:\Drivers\NetKVM\w10\amd64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="29">
+                    <Path>F:\Drivers\Balloon\w10\amd64</Path>
                 </PathAndCredentials>
             </DriverPaths>
         </component>
@@ -184,12 +247,54 @@
                 <PathAndCredentials wcm:action="add" wcm:keyValue="4">
                     <Path>E:\Drivers\viogpudo\w10\ARM64</Path>
                 </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="14">
+                    <Path>D:\Drivers\viogpudo\w10\ARM64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="24">
+                    <Path>F:\Drivers\viogpudo\w10\ARM64</Path>
+                </PathAndCredentials>
                 -->
                 <PathAndCredentials wcm:action="add" wcm:keyValue="5">
                     <Path>E:\Drivers\NetKVM\w10\ARM64</Path>
                 </PathAndCredentials>
                 <PathAndCredentials wcm:action="add" wcm:keyValue="6">
                     <Path>E:\Drivers\Balloon\w10\ARM64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="11">
+                    <Path>D:\Drivers\vioscsi\w10\ARM64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="12">
+                    <Path>D:\Drivers\viostor\w10\ARM64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="13">
+                    <Path>D:\Drivers\vioserial\w10\ARM64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="14">
+                    <Path>D:\Drivers\viogpudo\w10\ARM64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="15">
+                    <Path>D:\Drivers\NetKVM\w10\ARM64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="16">
+                    <Path>D:\Drivers\Balloon\w10\ARM64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="21">
+                    <Path>F:\Drivers\vioscsi\w10\ARM64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="22">
+                    <Path>F:\Drivers\viostor\w10\ARM64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="23">
+                    <Path>F:\Drivers\vioserial\w10\ARM64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="24">
+                    <Path>F:\Drivers\viogpudo\w10\ARM64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="25">
+                    <Path>F:\Drivers\NetKVM\w10\ARM64</Path>
+                </PathAndCredentials>
+                <PathAndCredentials wcm:action="add" wcm:keyValue="26">
+                    <Path>F:\Drivers\Balloon\w10\ARM64</Path>
                 </PathAndCredentials>
             </DriverPaths>
         </component>
@@ -211,7 +316,7 @@
                     <Order>1</Order>
                 </SynchronousCommand>
                 <SynchronousCommand wcm:action="add">
-                    <CommandLine>E:\utm-guest-tools.exe</CommandLine>
+                    <CommandLine>cmd /c (for %i in (D E F) do @if exist %i:\Autounattend.xml if exist %i:\utm-guest-tools.exe (start "" /wait %i:\utm-guest-tools.exe &amp; exit 0)) &amp; echo utm-guest-tools.exe not found on D: E: F: &amp; exit 1</CommandLine>
                     <Description>Install SPICE tools</Description>
                     <Order>2</Order>
                 </SynchronousCommand>
@@ -233,7 +338,7 @@
                     <Order>1</Order>
                 </SynchronousCommand>
                 <SynchronousCommand wcm:action="add">
-                    <CommandLine>E:\utm-guest-tools.exe</CommandLine>
+                    <CommandLine>cmd /c (for %i in (D E F) do @if exist %i:\Autounattend.xml if exist %i:\utm-guest-tools.exe (start "" /wait %i:\utm-guest-tools.exe &amp; exit 0)) &amp; echo utm-guest-tools.exe not found on D: E: F: &amp; exit 1</CommandLine>
                     <Description>Install SPICE tools</Description>
                     <Order>2</Order>
                 </SynchronousCommand>
